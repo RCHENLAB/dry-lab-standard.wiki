@@ -4,7 +4,9 @@ Here we provide an overview of the currently pipelines and packages used by our 
 
 # Data categories
 ✅  [sc-RNA-seq quality control](https://github.com/RCHENLAB/dry-lab-standard/blob/main/sc-RNA-seqqualitycontrol.md)
-✅ Single-Cell Analysis in Python
+
+✅ [Single-Cell Analysis in Python] (https://github.com/RCHENLAB/dry-lab-standard/blob/main/Single-Cell-Python.md)
+
 ✅ Multiome GRN inference
 ✅ RNA velocity
 ✅ Directed single-cell fate mapping
