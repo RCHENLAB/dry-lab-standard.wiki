@@ -13,7 +13,7 @@ Here we provide an overview of the currently pipelines and packages used by our 
 
 ✅  [Single-Cell Remover of Doublets](https://github.com/RCHENLAB/dry-lab-standard/blob/main/sc-Doublets.md)
 
-✅  [Annotation and cell type prediction of sc-RNA-seq]()
+✅  [Annotation and cell type prediction of sc-RNA-seq](https://github.com/RCHENLAB/dry-lab-standard/blob/main/annot-cellpredscpred.md)
 
 ✅  [Analysis toolkit for single-cell RNA-seq](https://github.com/RCHENLAB/dry-lab-standard/blob/main/toolkitsc.md)
 
