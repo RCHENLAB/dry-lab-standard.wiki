@@ -3,13 +3,33 @@ Here we provide an overview of the currently pipelines and packages used by our 
 
 
 # Data categories
+                      🖥️ sc-RNA-seq
+
 ✅  [sc-RNA-seq quality control](https://github.com/RCHENLAB/dry-lab-standard/blob/main/sc-RNA-seqqualitycontrol.md)
 
 ✅  [Single-Cell Analysis in Python](https://github.com/RCHENLAB/dry-lab-standard/blob/main/Single-Cell-Python.md)
 
-✅  [Multiome GRN inference](https://github.com/RCHENLAB/dry-lab-standard/blob/main/MultiomeGRNinference.md)
-
 ✅  [RNA velocity](https://github.com/RCHENLAB/dry-lab-standard/blob/main/RNAvelocity.md)
+
+✅  [Single-Cell Remover of Doublets](https://github.com/RCHENLAB/dry-lab-standard/blob/main/sc-Doublets.md)
+
+✅  [Annotation and cell type prediction of sc-RNA-seq]()
+
+✅  [Analysis toolkit for single-cell RNA-seq](https://github.com/RCHENLAB/dry-lab-standard/blob/main/toolkitsc.md)
+
+✅  [cellBC assignment of ONT LR scRNA-seq](https://github.com/RCHENLAB/dry-lab-standard/blob/main/cellbc-lr-sc-rna-seq.md)
+
+✅  [LR scRNA-seq QC](https://github.com/RCHENLAB/dry-lab-standard/blob/main/lr-qc-sc-rna-seq.md)
+
+                      🖥️ sc-ATAC-seq
+
+✅  [Processing and analyzing single-cell ATAC-seq data](https://github.com/RCHENLAB/dry-lab-standard/blob/main/processandanalysis-sc-atac-seq.md)
+
+✅  [scATAC quality control](https://github.com/RCHENLAB/dry-lab-standard/blob/main/qc-sc-atac-seq.md)
+
+
+
+                      🖥️ Modality analysis
 
 ✅  [Directed single-cell fate mapping](https://github.com/RCHENLAB/dry-lab-standard/blob/main/fatemapping.md)
 
@@ -17,29 +37,22 @@ Here we provide an overview of the currently pipelines and packages used by our 
 
 ✅  [Integrated analysis of multimodal single-cell data](https://github.com/RCHENLAB/dry-lab-standard/blob/main/multimodalsingle-celldata.md)
 
-✅ Single-Cell Remover of Doublets
+✅  [co-embedding of scRNA-seq and scATAC-seq](https://github.com/RCHENLAB/dry-lab-standard/blob/main/co-embeddingsc-rna-sc-atac.md)
 
-✅ Processing and analyzing single-cell ATAC-seq data
 
-✅ Analysis toolkit for single-cell RNA-seq
 
-✅ co-embedding of scRNA-seq and scATAC-seq
+                      🖥️ Other omic and multi-omic analysis
 
-✅ scATAC quality control
+✅  [Multiome GRN inference](https://github.com/RCHENLAB/dry-lab-standard/blob/main/MultiomeGRNinference.md)
 
-✅ cellBC assignment of ONT LR scRNA-seq
+✅  [LR sequence aligner](https://github.com/RCHENLAB/dry-lab-standard/blob/main/LRsequencealigner.md)
 
-✅ LR scRNA-seq QC
+✅  [Isoform detection and quantification across samples](https://github.com/RCHENLAB/dry-lab-standard/blob/main/isodetecannot.md)
 
-✅ LR sequence aligner
+✅  [Isoform detection](https://github.com/RCHENLAB/dry-lab-standard/blob/main/iso-detection.md)
 
-✅ Isoform detection and quantification across samples
+✅  [Isoform QC and filtering](https://github.com/RCHENLAB/dry-lab-standard/blob/main/isoqcandfilt.md)
 
-✅ Isoform detection
-
-✅ Isoform QC and filtering
-
-✅ Annotation and cell type prediction of sc-RNA-seq
 
 
 
