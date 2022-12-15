@@ -1,0 +1,29 @@
+## Welcome to the dry-lab-standard wiki! 💻 📈 🧬 
+Here we provide an overview of the currently pipelines and packages used by our Drylab members.
+
+
+# Data categories
+✅ sc-RNA-seq quality control
+✅ Single-Cell Analysis in Python
+✅ Multiome GRN inference
+✅ RNA velocity
+✅ Directed single-cell fate mapping
+✅ Multi-omic velocity inference
+✅ Integrated analysis of multimodal single-cell data
+✅ Single-Cell Remover of Doublets
+✅ Processing and analyzing single-cell ATAC-seq data
+✅ Analysis toolkit for single-cell RNA-seq.
+✅ co-embedding of scRNA-seq and scATAC-seq
+✅ scATAC quality control
+✅ cellBC assignment of ONT LR scRNA-seq
+✅ LR scRNA-seq QC
+
+
+❓ If you have questions or content to be add, please let us know!
+
+Table with the currently tools <https://bcmedu.sharepoint.com/:x:/s/MHG-Labs-Chen/ETQx3QUEeiVNmHdCrvaxTH4BO6xwkquBVCqiKOyPrtQyjg?e=TLk604> 
+LR sequence aligner
+Isoform detection and quantification across samples
+Isoform detection
+Isoform QC and filtering
+Annotation and cell type prediction of sc-RNA-seq
