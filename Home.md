@@ -56,7 +56,9 @@ Here we provide an overview of the currently pipelines and packages used by our 
 
  🖥️ Coding tips
 
-✅  [Directed single-cell fate mapping](https://github.com/RCHENLAB/dry-lab-standard/blob/main/codingtips.md)
+✅  [How to improve bash - python wrappers](https://github.com/RCHENLAB/dry-lab-standard/blob/main/codingtips.md)
+
+
 
 ❓ If you have questions or content to be add, please let us know!
 
