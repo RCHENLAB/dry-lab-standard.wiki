@@ -53,6 +53,8 @@ Here we provide an overview of the currently pipelines and packages used by our 
 
 ✅  [Isoform QC and filtering](https://github.com/RCHENLAB/dry-lab-standard/blob/main/isoqcandfilt.md)
 
+✅ [Pathway enrichment analysis with PathfindR(https://github.com/RCHENLAB/dry-lab-standard/blob/main/pathwayanalysis.md)
+
 
  🖥️ Coding tips
 
