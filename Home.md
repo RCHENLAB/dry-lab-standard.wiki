@@ -20,6 +20,9 @@ Here we provide an overview of the currently pipelines and packages used by our 
 ✅  [cellBC assignment of ONT LR scRNA-seq](https://github.com/RCHENLAB/dry-lab-standard/blob/main/cellbc-lr-sc-rna-seq.md)
 
 ✅  [LR scRNA-seq QC](https://github.com/RCHENLAB/dry-lab-standard/blob/main/lr-qc-sc-rna-seq.md)
+✅  [Benchmark for integration algorithms](https://github.com/RCHENLAB/dry-lab-standard/blob/main/benchmark.md)
+
+
 
                       🖥️ sc-ATAC-seq
 
