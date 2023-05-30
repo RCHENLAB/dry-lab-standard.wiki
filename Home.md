@@ -9,6 +9,10 @@ Here we provide an overview of the currently pipelines and packages used by our 
 
  - Reference book - Bioinformatic Data Skills - https://github.com/RCHENLAB/dry-lab-standard/blob/main/book-bioinformatics-data-skills.pdf
 
+ - R tutorial at w3 - https://www.w3schools.com/r/default.asp
+ 
+ - Python tutorial at w3 - https://www.w3schools.com/python/default.asp
+
 
 # Data categories
                       🖥️ sc-RNA-seq
