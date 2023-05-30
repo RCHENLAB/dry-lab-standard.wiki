@@ -3,6 +3,8 @@ Here we provide an overview of the currently pipelines and packages used by our 
 
 💻 For the DryLab summer students:
 
+ - Introduction to DryLab - same as available at Teams DryLab page - https://github.com/RCHENLAB/dry-lab-standard
+
  - The Linux platform https://github.com/RCHENLAB/dry-lab-standard/blob/main/The%20Linux%20platform.docx
 
  - Reference book - Bioinformatic Data Skills - https://github.com/RCHENLAB/dry-lab-standard/blob/main/book-bioinformatics-data-skills.pdf
