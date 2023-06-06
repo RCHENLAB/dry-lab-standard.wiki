@@ -13,6 +13,8 @@ Here we provide an overview of the currently pipelines and packages used by our 
  
  - Python tutorial at w3 - https://www.w3schools.com/python/default.asp
 
+ - Vim tutorial - https://vim.rtorr.com/
+
 
 # Data categories
                       🖥️ sc-RNA-seq
