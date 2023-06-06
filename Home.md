@@ -37,6 +37,8 @@ Here we provide an overview of the currently pipelines and packages used by our 
 ✅  [Benchmark for integration algorithms](https://github.com/RCHENLAB/dry-lab-standard/blob/main/benchmark.md)
 
 
+✅  [scRNA-seq meta-analysis workflow](https://github.com/RCHENLAB/dry-lab-standard/blob/main/metaanalysis.md)
+
 
                       🖥️ sc-ATAC-seq
 
