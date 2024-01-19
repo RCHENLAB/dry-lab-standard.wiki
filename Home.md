@@ -52,6 +52,8 @@ Here we provide an overview of the currently pipelines and packages used by our 
 
 ✅  [scATAC quality control](https://github.com/RCHENLAB/dry-lab-standard/blob/main/qc-sc-atac-seq.md)
 
+✅   [scATAC using ArchR](https://github.com/RCHENLAB/dry-lab-standard/blob/main/atacseqsignac.md)
+
 
 
                       🖥️ Modality analysis
