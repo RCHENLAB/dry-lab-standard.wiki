@@ -67,6 +67,11 @@ Here we provide an overview of the currently pipelines and packages used by our 
 ✅  [co-embedding of scRNA-seq and scATAC-seq](https://github.com/RCHENLAB/dry-lab-standard/blob/main/co-embeddingsc-rna-sc-atac.md)
 
 
+                      🖥️ Spatial transcriptomics
+
+✅  [MERFISH data analysis](https://github.com/RCHENLAB/dry-lab-standard/blob/main/merfishanalysis.md)
+
+
 
                       🖥️ Other omic and multi-omic analysis
 
