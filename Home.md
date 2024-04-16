@@ -17,6 +17,9 @@ Here we provide an overview of the currently pipelines and packages used by our 
 
  - Vim tutorial - https://vim.rtorr.com/
 
+💻 Tutorial:  [how to install and run Matlab from your local machine into Taco server](https://github.com/RCHENLAB/dry-lab-standard/blob/main/matlabtutorial.md)
+
+
 
 # Data categories
                       🖥️ sc-RNA-seq
